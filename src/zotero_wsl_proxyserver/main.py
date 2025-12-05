@@ -27,7 +27,7 @@ ZOTERO_PORT = 23119
 def app_error_exit():
     print("\n")
     # Only support Windows
-    os.system('pause')
+    os.system('pause.exe')
     sys.exit(1)
 
 
